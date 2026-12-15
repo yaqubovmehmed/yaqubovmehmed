@@ -1,31 +1,29 @@
-<div align="center">
+# Hi there 👋, I'm Mehmedjon Yaqubov
 
-# Hi, I’m Mehmedjon Yaqubov 👋
+### 🚀 Aspiring Backend Engineer & Python Programmer
 
-**Python / Backend Developer · Telegram Bots · Web Apps**
+Passionate about crafting robust backend systems, scalable architectures, and intelligent automation bots using Python and modern web technologies. Always exploring, building, and refining software solutions to solve real-world problems.
 
-I build practical digital tools, with a focus on useful applications for Uzbek-speaking communities.
+---
 
-[![GitHub](https://img.shields.io/badge/GitHub-yaqubovmehmed-181717?logo=github)](https://github.com/yaqubovmehmed)
+### 💻 Tech Stack & Tools
+- **Languages:** Python, JavaScript, HTML/CSS, PowerShell
+- **Backend & Databases:** Django, REST APIs, SQLite
+- **Automation & Tools:** Git, GitHub, Linux, Windows Automation (Winget)
 
-</div>
+---
 
-## Featured projects
+### 📂 Featured Projects
+- **[Winget Daily](https://github.com/yaqubovmehmed/winget-daily):** Automated daily Windows app updates with winget.
+- **[Krot](https://github.com/yaqubovmehmed/Krot):** Safe, manual Windows cache cleaner with a mole tray icon.
+- **[Learning Center Management Bot](https://github.com/yaqubovmehmed/learning-center-management-bot):** Python Telegram bot for streamlined education center operations.
+- **[HavoUz](https://github.com/yaqubovmehmed/HavoUz):** Interactive web application displaying real-time weather information for Uzbekistan and worldwide.
 
-| Project | About |
-| --- | --- |
-| 🎓 [Learning Center Management Bot](https://github.com/yaqubovmehmed/learning-center-management-bot) | A Telegram bot for managing students, groups, attendance, test results, and parent communication. |
-| 🛍 [Telegram Shopping Bot](https://github.com/yaqubovmehmed/Telegram-Shopping-Bot) | An Uzbek-language shop bot with a catalog, cart, checkout, payments, admin tools, and a Telegram Mini App. |
-| [Dailiy Winget Updater](https://github.com/yaqubovmehmed/winget-daily)
+---
 
-## Technologies
+### 📊 GitHub Stats
+![Mehmedjon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yaqubovmehmed&show_icons=true&theme=radical&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yaqubovmehmed&layout=compact&theme=radical&hide_border=true)
 
-**Backend:** Python, aiogram, SQLAlchemy, SQLite  
-**Web:** HTML, CSS, JavaScript  
-**Tools:** Docker, Git, GitHub Actions
-
-## Current focus
-
-- Easy-to-use Telegram bots and web apps
-- Clear setup guides and secure configuration
-- Practical digital products for Uzbek-speaking users
+---
+⚡ *“Simplicity is the soul of efficiency.”*
